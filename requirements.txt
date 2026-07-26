@@ -1,0 +1,11 @@
+# Core scaffold deps
+anthropic>=0.49.0
+pydantic>=2.6
+
+# Added in later sprints (kept here so the file is the single source of truth):
+#   fastapi>=0.110      # /research SSE endpoint (days 25-27)
+#   uvicorn[standard]   # ASGI server
+#   sse-starlette       # SSE response helper
+#   asyncpg / psycopg   # Postgres run-state + message history
+#   pgvector            # RAG retrieval for query_docs
+#   httpx               # fetch_url / web_search HTTP client
